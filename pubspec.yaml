@@ -1,0 +1,35 @@
+name: hydrostride
+description: "Quench your thirst for a healthier lifestyle with \"corse_project_tracker,\" a beautifully designed Flutter app that intuitively tracks your hydration and activity, helping you meet your daily wellness goals with style."
+publish_to: "none"
+version: 1.0.0
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  shared_preferences: ^2.0.0
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.1.0
+  sqflite: ^2.0.0
+  path: ^1.0.0
+  pedometer: ^4.0.0
+  intl: 0.20.2
+  fl_chart: 0.68.0
+  permission_handler: ^12.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/icons/dreamflow_icon.jpg
+  remove_alpha_ios: true
