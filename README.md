@@ -97,7 +97,7 @@ HydroStride объединяет отслеживание питьевого р�
 
 ## Презентация к проекту
 <img width="1600" height="900" alt="изображение" src="https://github.com/user-attachments/assets/904310d9-c477-418d-a100-e1ca66529290" />
-<img width="1600" height="900" alt="изображение" src="https://github.com/user-attachments/assets/d15163f4-59bb-4063-a97f-e9b1ce5cc5dd" />
+<img width="1600" height="900" alt="изображение" src="https://github.com/user-attachments/assets/f1dabf14-23d2-42a2-90ab-9740864709a1" />
 <img width="1600" height="900" alt="изображение" src="https://github.com/user-attachments/assets/401828a2-f545-44a5-8068-feef494e023a" />
 <img width="1600" height="900" alt="изображение" src="https://github.com/user-attachments/assets/edce69d8-4544-4dd4-ae82-4bec45937a77" />
 <img width="1600" height="900" alt="изображение" src="https://github.com/user-attachments/assets/d4fd72d5-03b5-4507-8cab-47087c5d065d" />
